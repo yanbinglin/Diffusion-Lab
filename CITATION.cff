@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "如在研究中使用 Diffusion Lab，请引用本软件并注明所用 Git 提交。"
+type: software
+title: "Diffusion Lab: 扩散模型交互学习实验室"
+authors:
+  - name: "yanbinglin"
+    website: "https://github.com/yanbinglin"
+repository-code: "https://github.com/yanbinglin/Diffusion-Lab"
+url: "https://yanbinglin.github.io/Diffusion-Lab/"
+license:
+  - MIT
+  - CC-BY-NC-SA-4.0
+abstract: "中文扩散模型交互教学软件，包含十二章课程、浏览器端去噪训练、可视化实验及论文索引。原创程序代码采用 MIT，原创教学内容采用 CC BY-NC-SA 4.0。"
+keywords:
+  - diffusion models
+  - interactive learning
+  - generative modeling
+  - multimodal learning

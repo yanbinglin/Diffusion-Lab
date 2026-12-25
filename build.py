@@ -22,7 +22,7 @@ def bundle(extension=''):
 
     html = re.sub(r'<link rel="stylesheet" href="([^"]+)">', styles, read('index.html'))
     html = re.sub(r'<script src="([^"]+)"></script>', script, html)
-    for license_file in ('package/LICENSE', 'package/LICENSE.md'):
+    for license_file in ('LICENSE', 'LICENSE-CONTENT', 'package/LICENSE', 'package/LICENSE.md'):
         html += '\n<!--\n' + read(license_file).replace('--', '—') + '\n-->'
     if 'url(fonts/' in html:
         raise ValueError('Unresolved fonts')
